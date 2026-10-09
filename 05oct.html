@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <style>
+    div{
+        height: 100px;
+        width: 100px;
+        border: 2px solid;
+        border-radius: 50%;
+        background: linear-gradient(red,blue);
+        margin: 0px auto;
+        animation-name: anime;
+        animation-duration: 900ms;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+        animation-timing-function: ease-in;
+    }
+    @keyframes anime{
+        0%{
+            tranform: translateY(0px);
+        }
+        100%{
+            transform: translateY(85vh)rotate(360deg);
+        }
+    }
+   </style>
+</head>
+<body>
+    <div >
+
+    </div>
+</body>
+</html>

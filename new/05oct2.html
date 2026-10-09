@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    body{
+        height: 100vh;
+        background-color: bisque;
+    }
+    div{
+        display: inline-block;
+        margin: 0px auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+       
+    }
+    .circle{
+        display: flex;
+        align-items: center;
+    }
+    #one{
+        height: 100px;
+        width: 100px;
+        background: linear-gradient(red,orange);
+        border-radius: 50%;
+        animation-name: anime;
+        animation-duration: 1s;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+        animation-timing-function: ease-in-out;
+    }
+    #two{
+        height: 100px;
+        width: 100px;
+        background: linear-gradient(rgb(111, 0, 255),rgb(235, 39, 235));
+        border-radius: 50%;
+        animation-name: anime;
+        animation-duration: 1s;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+        animation-timing-function: ease-in-out;
+    }
+    #three{
+        height: 100px;
+        width: 100px;
+        background: linear-gradient(rgb(116, 3, 144),orange);
+        border-radius: 50%;
+        animation-name: anime;
+        animation-duration: 1s;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+        animation-timing-function: ease-in-out;
+    }
+    /* .circle;:nth-child(1){
+
+    } */
+     @keyframes anime{
+
+     }
+   </style>
+</head>
+<body>
+    <div id="one" class="circle"> </div>
+    <div id="two" class="circle"></div>
+    <div id="three" class="circle"></div>
+</body>
+</html>
