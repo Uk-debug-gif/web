@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+       }
+       .carousel{
+         margin: 100px auto;
+         width: 90%;
+         display: flex;
+         border: 5px solid black;
+         overflow: hidden;
+
+
+       }
+       .track{
+         display: flex;
+         animation: scroll 12s linear infinite
+         width: max-content;
+       }
+       .group{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1cm;
+        padding-right: 20px;
+       }
+       .one{
+        width: 40px;
+        height: 30vh;
+        padding: 2vh;
+        background: beige;
+        border-radius: 5px;
+        text-align: center;
+        border: 2px solid;
+       }
+       @keyframes scroll{
+        from{
+            transform: translateX(0%);
+        }
+        to{
+            transform: translateX(-50%);
+        }
+    }
+        .carousel:hover .track{
+            animation-play-state: paused;
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="carousel">
+        <div class="track">
+        <div id="one" class="one">1</div>
+        <div id="two" class="one">2</div>
+        <div id="three" class="one">3</div>
+        <div id="four" class="one">4</div>
+        <div id="five" class="one">5</div>
+        <div id="six" class="one">6</div>
+        </div>
+        <div class="group">
+            <div class="one">1</div>
+            <div class="one">2</div>
+            <div class="one">3</div>
+            <div class="one">4</div>
+            <div class="one">5</div>
+            <div class="one">6</div>
+        </div>
+    </div>
+</body>
+</html>
